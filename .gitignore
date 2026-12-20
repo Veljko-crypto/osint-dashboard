@@ -1,0 +1,15 @@
+
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+*.db
+data/
+.idea/
+*.iml
+target/
+node_modules/
+dist/
+.DS_Store
